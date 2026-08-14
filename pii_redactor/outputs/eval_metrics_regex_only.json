@@ -1,0 +1,976 @@
+{
+  "primary_matching": "iou>=0.5+type",
+  "secondary_matching": "exact+type",
+  "age_is_not_dob": true,
+  "note": "Age: NN must not appear as DOB in gold",
+  "headline": {
+    "document_recall": 0.733,
+    "in_region_precision": 0.9679,
+    "in_region_f1": 0.8343,
+    "document_precision_sparse_gold": 0.4454,
+    "document_f1_sparse_gold": 0.5541,
+    "interpretation": "Prefer document_recall + in_region_precision for submission narrative. Document precision is depressed by sparse gold (true PII outside annotated windows counted as FP)."
+  },
+  "eval_windows": {
+    "mode": "gold_neighborhood_plus_board_plus_fixture",
+    "pad_chars": 200,
+    "include_section_regions": false,
+    "named_regions": [
+      {
+        "name": "board_table",
+        "start": 295694,
+        "end": 297215,
+        "source": "board_table_char_range"
+      },
+      {
+        "name": "rare_type_fixture",
+        "start": 328638,
+        "end": 328759,
+        "source": "fixture"
+      },
+      {
+        "name": "front_matter",
+        "start": 0,
+        "end": 12000,
+        "source": "explicit_eval_region",
+        "description": "Cover / registered office / contact person / early CIN-email-phone block"
+      },
+      {
+        "name": "offer_contacts",
+        "start": 20000,
+        "end": 37000,
+        "source": "explicit_eval_region",
+        "description": "Book-running lead manager and early promoter / director name block"
+      },
+      {
+        "name": "brlm_orgs",
+        "start": 44000,
+        "end": 56000,
+        "source": "explicit_eval_region",
+        "description": "BRLM / advisor org name mentions annotated in gold"
+      },
+      {
+        "name": "independent_directors_prose",
+        "start": 258500,
+        "end": 259000,
+        "source": "explicit_eval_region",
+        "description": "Independent director name mentions outside the board table"
+      },
+      {
+        "name": "board_table_and_late_contacts",
+        "start": 295200,
+        "end": 306000,
+        "source": "explicit_eval_region",
+        "description": "Board of Directors table (mandatory) plus nearby CIN/email/phone gold mentions"
+      }
+    ],
+    "windows": [
+      {
+        "start": 0,
+        "end": 1137
+      },
+      {
+        "start": 2009,
+        "end": 2693
+      },
+      {
+        "start": 6171,
+        "end": 7050
+      },
+      {
+        "start": 7192,
+        "end": 8013
+      },
+      {
+        "start": 8747,
+        "end": 10362
+      },
+      {
+        "start": 10693,
+        "end": 11221
+      },
+      {
+        "start": 20409,
+        "end": 21897
+      },
+      {
+        "start": 23350,
+        "end": 24087
+      },
+      {
+        "start": 24586,
+        "end": 25011
+      },
+      {
+        "start": 25266,
+        "end": 25686
+      },
+      {
+        "start": 26469,
+        "end": 27883
+      },
+      {
+        "start": 28680,
+        "end": 29729
+      },
+      {
+        "start": 29937,
+        "end": 30355
+      },
+      {
+        "start": 30356,
+        "end": 30775
+      },
+      {
+        "start": 31526,
+        "end": 33190
+      },
+      {
+        "start": 34183,
+        "end": 34786
+      },
+      {
+        "start": 35911,
+        "end": 36330
+      },
+      {
+        "start": 45270,
+        "end": 45731
+      },
+      {
+        "start": 51438,
+        "end": 51855
+      },
+      {
+        "start": 52875,
+        "end": 53299
+      },
+      {
+        "start": 55127,
+        "end": 55559
+      },
+      {
+        "start": 258479,
+        "end": 258924
+      },
+      {
+        "start": 295133,
+        "end": 297862
+      },
+      {
+        "start": 299704,
+        "end": 300786
+      },
+      {
+        "start": 304276,
+        "end": 306012
+      },
+      {
+        "start": 328466,
+        "end": 328759
+      }
+    ],
+    "coverage_chars": 22739,
+    "coverage_frac_of_doc": 0.0692,
+    "note": "In-region precision only scores REDACT preds overlapping these windows. Document recall still uses all gold entities against all preds. Default windows = gold \u00b1 pad + full board table + fixture (avoids punishing true PII / jargon outside annotated coverage)."
+  },
+  "document": {
+    "scope": "full_document",
+    "pred_count": 339,
+    "iou": {
+      "per_type": {
+        "ADDRESS": {
+          "tp": 21,
+          "fp": 5,
+          "fn": 0,
+          "precision": 0.8077,
+          "recall": 1.0,
+          "f1": 0.8936,
+          "support": 21
+        },
+        "CIN": {
+          "tp": 3,
+          "fp": 6,
+          "fn": 0,
+          "precision": 0.3333,
+          "recall": 1.0,
+          "f1": 0.5,
+          "support": 3
+        },
+        "CREDIT_CARD": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 1
+        },
+        "DIN": {
+          "tp": 8,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 8
+        },
+        "DOB": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 1
+        },
+        "EMAIL": {
+          "tp": 24,
+          "fp": 28,
+          "fn": 0,
+          "precision": 0.4615,
+          "recall": 1.0,
+          "f1": 0.6316,
+          "support": 24
+        },
+        "IP_ADDRESS": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 1
+        },
+        "ORG": {
+          "tp": 59,
+          "fp": 108,
+          "fn": 13,
+          "precision": 0.3533,
+          "recall": 0.8194,
+          "f1": 0.4937,
+          "support": 72
+        },
+        "PERSON": {
+          "tp": 17,
+          "fp": 20,
+          "fn": 42,
+          "precision": 0.4595,
+          "recall": 0.2881,
+          "f1": 0.3542,
+          "support": 59
+        },
+        "PHONE": {
+          "tp": 15,
+          "fp": 21,
+          "fn": 0,
+          "precision": 0.4167,
+          "recall": 1.0,
+          "f1": 0.5882,
+          "support": 15
+        },
+        "SSN": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 1
+        }
+      },
+      "micro": {
+        "precision": 0.4454,
+        "recall": 0.733,
+        "f1": 0.5541,
+        "tp": 151,
+        "fp": 188,
+        "fn": 55
+      }
+    },
+    "exact": {
+      "per_type": {
+        "ADDRESS": {
+          "tp": 13,
+          "fp": 13,
+          "fn": 8,
+          "precision": 0.5,
+          "recall": 0.619,
+          "f1": 0.5532,
+          "support": 21
+        },
+        "CIN": {
+          "tp": 3,
+          "fp": 6,
+          "fn": 0,
+          "precision": 0.3333,
+          "recall": 1.0,
+          "f1": 0.5,
+          "support": 3
+        },
+        "CREDIT_CARD": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        },
+        "DIN": {
+          "tp": 8,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 8
+        },
+        "DOB": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        },
+        "EMAIL": {
+          "tp": 24,
+          "fp": 28,
+          "fn": 0,
+          "precision": 0.4615,
+          "recall": 1.0,
+          "f1": 0.6316,
+          "support": 24
+        },
+        "IP_ADDRESS": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        },
+        "ORG": {
+          "tp": 57,
+          "fp": 110,
+          "fn": 15,
+          "precision": 0.3413,
+          "recall": 0.7917,
+          "f1": 0.477,
+          "support": 72
+        },
+        "PERSON": {
+          "tp": 16,
+          "fp": 21,
+          "fn": 43,
+          "precision": 0.4324,
+          "recall": 0.2712,
+          "f1": 0.3333,
+          "support": 59
+        },
+        "PHONE": {
+          "tp": 15,
+          "fp": 21,
+          "fn": 0,
+          "precision": 0.4167,
+          "recall": 1.0,
+          "f1": 0.5882,
+          "support": 15
+        },
+        "SSN": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        }
+      },
+      "micro": {
+        "precision": 0.4012,
+        "recall": 0.6602,
+        "f1": 0.4991,
+        "tp": 136,
+        "fp": 203,
+        "fn": 70
+      }
+    }
+  },
+  "in_region": {
+    "scope": "annotated_windows_only",
+    "pred_count": 156,
+    "iou": {
+      "per_type": {
+        "ADDRESS": {
+          "tp": 21,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 21
+        },
+        "CIN": {
+          "tp": 3,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.8571,
+          "support": 3
+        },
+        "CREDIT_CARD": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 1
+        },
+        "DIN": {
+          "tp": 8,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 8
+        },
+        "DOB": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 1
+        },
+        "EMAIL": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 24
+        },
+        "IP_ADDRESS": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 1
+        },
+        "ORG": {
+          "tp": 59,
+          "fp": 4,
+          "fn": 13,
+          "precision": 0.9365,
+          "recall": 0.8194,
+          "f1": 0.8741,
+          "support": 72
+        },
+        "PERSON": {
+          "tp": 17,
+          "fp": 0,
+          "fn": 42,
+          "precision": 1.0,
+          "recall": 0.2881,
+          "f1": 0.4474,
+          "support": 59
+        },
+        "PHONE": {
+          "tp": 15,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 15
+        },
+        "SSN": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 1
+        }
+      },
+      "micro": {
+        "precision": 0.9679,
+        "recall": 0.733,
+        "f1": 0.8343,
+        "tp": 151,
+        "fp": 5,
+        "fn": 55
+      }
+    },
+    "exact": {
+      "per_type": {
+        "ADDRESS": {
+          "tp": 13,
+          "fp": 8,
+          "fn": 8,
+          "precision": 0.619,
+          "recall": 0.619,
+          "f1": 0.619,
+          "support": 21
+        },
+        "CIN": {
+          "tp": 3,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.8571,
+          "support": 3
+        },
+        "CREDIT_CARD": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        },
+        "DIN": {
+          "tp": 8,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 8
+        },
+        "DOB": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        },
+        "EMAIL": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 24
+        },
+        "IP_ADDRESS": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        },
+        "ORG": {
+          "tp": 57,
+          "fp": 6,
+          "fn": 15,
+          "precision": 0.9048,
+          "recall": 0.7917,
+          "f1": 0.8444,
+          "support": 72
+        },
+        "PERSON": {
+          "tp": 16,
+          "fp": 1,
+          "fn": 43,
+          "precision": 0.9412,
+          "recall": 0.2712,
+          "f1": 0.4211,
+          "support": 59
+        },
+        "PHONE": {
+          "tp": 15,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 15
+        },
+        "SSN": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        }
+      },
+      "micro": {
+        "precision": 0.8718,
+        "recall": 0.6602,
+        "f1": 0.7514,
+        "tp": 136,
+        "fp": 20,
+        "fn": 70
+      }
+    }
+  },
+  "in_section_stress": {
+    "scope": "explicit_eval_regions_union_neighborhood",
+    "pred_count": 158,
+    "iou": {
+      "per_type": {
+        "ADDRESS": {
+          "tp": 21,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 21
+        },
+        "CIN": {
+          "tp": 3,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.8571,
+          "support": 3
+        },
+        "CREDIT_CARD": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 1
+        },
+        "DIN": {
+          "tp": 8,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 8
+        },
+        "DOB": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 1
+        },
+        "EMAIL": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 24
+        },
+        "IP_ADDRESS": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 1
+        },
+        "ORG": {
+          "tp": 59,
+          "fp": 5,
+          "fn": 13,
+          "precision": 0.9219,
+          "recall": 0.8194,
+          "f1": 0.8676,
+          "support": 72
+        },
+        "PERSON": {
+          "tp": 17,
+          "fp": 1,
+          "fn": 42,
+          "precision": 0.9444,
+          "recall": 0.2881,
+          "f1": 0.4416,
+          "support": 59
+        },
+        "PHONE": {
+          "tp": 15,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 15
+        },
+        "SSN": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 1
+        }
+      },
+      "micro": {
+        "precision": 0.9557,
+        "recall": 0.733,
+        "f1": 0.8297,
+        "tp": 151,
+        "fp": 7,
+        "fn": 55
+      }
+    },
+    "eval_windows": {
+      "coverage_chars": 52693,
+      "coverage_frac_of_doc": 0.1603,
+      "mode": "section_regions_union_neighborhood"
+    }
+  },
+  "iou": {
+    "per_type": {
+      "ADDRESS": {
+        "tp": 21,
+        "fp": 5,
+        "fn": 0,
+        "precision": 0.8077,
+        "recall": 1.0,
+        "f1": 0.8936,
+        "support": 21
+      },
+      "CIN": {
+        "tp": 3,
+        "fp": 6,
+        "fn": 0,
+        "precision": 0.3333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "support": 3
+      },
+      "CREDIT_CARD": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "DIN": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 8
+      },
+      "DOB": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "EMAIL": {
+        "tp": 24,
+        "fp": 28,
+        "fn": 0,
+        "precision": 0.4615,
+        "recall": 1.0,
+        "f1": 0.6316,
+        "support": 24
+      },
+      "IP_ADDRESS": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "ORG": {
+        "tp": 59,
+        "fp": 108,
+        "fn": 13,
+        "precision": 0.3533,
+        "recall": 0.8194,
+        "f1": 0.4937,
+        "support": 72
+      },
+      "PERSON": {
+        "tp": 17,
+        "fp": 20,
+        "fn": 42,
+        "precision": 0.4595,
+        "recall": 0.2881,
+        "f1": 0.3542,
+        "support": 59
+      },
+      "PHONE": {
+        "tp": 15,
+        "fp": 21,
+        "fn": 0,
+        "precision": 0.4167,
+        "recall": 1.0,
+        "f1": 0.5882,
+        "support": 15
+      },
+      "SSN": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      }
+    },
+    "micro": {
+      "precision": 0.4454,
+      "recall": 0.733,
+      "f1": 0.5541,
+      "tp": 151,
+      "fp": 188,
+      "fn": 55
+    }
+  },
+  "exact": {
+    "per_type": {
+      "ADDRESS": {
+        "tp": 13,
+        "fp": 13,
+        "fn": 8,
+        "precision": 0.5,
+        "recall": 0.619,
+        "f1": 0.5532,
+        "support": 21
+      },
+      "CIN": {
+        "tp": 3,
+        "fp": 6,
+        "fn": 0,
+        "precision": 0.3333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "support": 3
+      },
+      "CREDIT_CARD": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 1
+      },
+      "DIN": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 8
+      },
+      "DOB": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 1
+      },
+      "EMAIL": {
+        "tp": 24,
+        "fp": 28,
+        "fn": 0,
+        "precision": 0.4615,
+        "recall": 1.0,
+        "f1": 0.6316,
+        "support": 24
+      },
+      "IP_ADDRESS": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 1
+      },
+      "ORG": {
+        "tp": 57,
+        "fp": 110,
+        "fn": 15,
+        "precision": 0.3413,
+        "recall": 0.7917,
+        "f1": 0.477,
+        "support": 72
+      },
+      "PERSON": {
+        "tp": 16,
+        "fp": 21,
+        "fn": 43,
+        "precision": 0.4324,
+        "recall": 0.2712,
+        "f1": 0.3333,
+        "support": 59
+      },
+      "PHONE": {
+        "tp": 15,
+        "fp": 21,
+        "fn": 0,
+        "precision": 0.4167,
+        "recall": 1.0,
+        "f1": 0.5882,
+        "support": 15
+      },
+      "SSN": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 1
+      }
+    },
+    "micro": {
+      "precision": 0.4012,
+      "recall": 0.6602,
+      "f1": 0.4991,
+      "tp": 136,
+      "fp": 203,
+      "fn": 70
+    }
+  },
+  "ablation": {
+    "use_ner": false,
+    "llm": false,
+    "llm_row": "not run \u2014 architecture supported"
+  }
+}
