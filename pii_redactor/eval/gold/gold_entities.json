@@ -1,0 +1,1456 @@
+{
+  "description": "Gold: front-matter contacts + full Board of Directors table region (mandatory). ORG/PERSON/EMAIL/ADDRESS gold expanded inside contact/board eval windows. Age fields intentionally NOT labeled as DOB.",
+  "canonical_sha256": "DE6BD8371A172E25F80BBBCB875868EED4AB0256C66C8CCB04921C174419468A",
+  "board_table_char_range": [
+    295694,
+    297215
+  ],
+  "eval_regions": [
+    {
+      "name": "front_matter",
+      "start": 0,
+      "end": 12000,
+      "description": "Cover / registered office / contact person / early CIN-email-phone block"
+    },
+    {
+      "name": "offer_contacts",
+      "start": 20000,
+      "end": 37000,
+      "description": "Book-running lead manager and early promoter / director name block"
+    },
+    {
+      "name": "brlm_orgs",
+      "start": 44000,
+      "end": 56000,
+      "description": "BRLM / advisor org name mentions annotated in gold"
+    },
+    {
+      "name": "independent_directors_prose",
+      "start": 258500,
+      "end": 259000,
+      "description": "Independent director name mentions outside the board table"
+    },
+    {
+      "name": "board_table_and_late_contacts",
+      "start": 295200,
+      "end": 306000,
+      "description": "Board of Directors table (mandatory) plus nearby CIN/email/phone gold mentions"
+    }
+  ],
+  "entities": [
+    {
+      "start": 593,
+      "end": 624,
+      "text": "cs.connect@kshinternational.com",
+      "pii_type": "EMAIL",
+      "region": "global"
+    },
+    {
+      "start": 9666,
+      "end": 9697,
+      "text": "cs.connect@kshinternational.com",
+      "pii_type": "EMAIL",
+      "region": "global"
+    },
+    {
+      "start": 6438,
+      "end": 6456,
+      "text": "ksh.ipo@nuvama.com",
+      "pii_type": "EMAIL",
+      "region": "global"
+    },
+    {
+      "start": 20796,
+      "end": 20814,
+      "text": "ksh.ipo@nuvama.com",
+      "pii_type": "EMAIL",
+      "region": "global"
+    },
+    {
+      "start": 300094,
+      "end": 300112,
+      "text": "ksh.ipo@nuvama.com",
+      "pii_type": "EMAIL",
+      "region": "global"
+    },
+    {
+      "start": 6546,
+      "end": 6569,
+      "text": "ksh@icicisecurities.com",
+      "pii_type": "EMAIL",
+      "region": "global"
+    },
+    {
+      "start": 21124,
+      "end": 21147,
+      "text": "ksh@icicisecurities.com",
+      "pii_type": "EMAIL",
+      "region": "global"
+    },
+    {
+      "start": 300425,
+      "end": 300448,
+      "text": "ksh@icicisecurities.com",
+      "pii_type": "EMAIL",
+      "region": "global"
+    },
+    {
+      "start": 297624,
+      "end": 297662,
+      "text": "Sarthak.malvadkar@kshinterantional.com",
+      "pii_type": "EMAIL",
+      "region": "global"
+    },
+    {
+      "start": 6468,
+      "end": 6484,
+      "text": "+91 22 4009 4400",
+      "pii_type": "PHONE",
+      "region": "global"
+    },
+    {
+      "start": 6581,
+      "end": 6597,
+      "text": "+91 22 6807 7100",
+      "pii_type": "PHONE",
+      "region": "global"
+    },
+    {
+      "start": 21099,
+      "end": 21115,
+      "text": "+91 22 6807 7100",
+      "pii_type": "PHONE",
+      "region": "global"
+    },
+    {
+      "start": 300401,
+      "end": 300417,
+      "text": "+91 22 6807 7100",
+      "pii_type": "PHONE",
+      "region": "global"
+    },
+    {
+      "start": 6789,
+      "end": 6804,
+      "text": "+91 81081 14949",
+      "pii_type": "PHONE",
+      "region": "global"
+    },
+    {
+      "start": 21504,
+      "end": 21519,
+      "text": "+91 81081 14949",
+      "pii_type": "PHONE",
+      "region": "global"
+    },
+    {
+      "start": 305619,
+      "end": 305634,
+      "text": "+91 81081 14949",
+      "pii_type": "PHONE",
+      "region": "global"
+    },
+    {
+      "start": 636,
+      "end": 652,
+      "text": "+ 91 20 45053237",
+      "pii_type": "PHONE",
+      "region": "global"
+    },
+    {
+      "start": 297599,
+      "end": 297615,
+      "text": "+ 91 20 45053237",
+      "pii_type": "PHONE",
+      "region": "global"
+    },
+    {
+      "start": 527,
+      "end": 544,
+      "text": "Sarthak Malvadkar",
+      "pii_type": "PERSON",
+      "region": "global"
+    },
+    {
+      "start": 9567,
+      "end": 9584,
+      "text": "Sarthak Malvadkar",
+      "pii_type": "PERSON",
+      "region": "global"
+    },
+    {
+      "start": 27269,
+      "end": 27286,
+      "text": "Sarthak Malvadkar",
+      "pii_type": "PERSON",
+      "region": "global"
+    },
+    {
+      "start": 2209,
+      "end": 2230,
+      "text": "Kushal Subbayya Hegde",
+      "pii_type": "PERSON",
+      "region": "global"
+    },
+    {
+      "start": 26669,
+      "end": 26690,
+      "text": "Kushal Subbayya Hegde",
+      "pii_type": "PERSON",
+      "region": "global"
+    },
+    {
+      "start": 31726,
+      "end": 31747,
+      "text": "Kushal Subbayya Hegde",
+      "pii_type": "PERSON",
+      "region": "global"
+    },
+    {
+      "start": 2274,
+      "end": 2293,
+      "text": "Pushpa Kushal Hegde",
+      "pii_type": "PERSON",
+      "region": "global"
+    },
+    {
+      "start": 31749,
+      "end": 31768,
+      "text": "Pushpa Kushal Hegde",
+      "pii_type": "PERSON",
+      "region": "global"
+    },
+    {
+      "start": 32083,
+      "end": 32102,
+      "text": "Pushpa Kushal Hegde",
+      "pii_type": "PERSON",
+      "region": "global"
+    },
+    {
+      "start": 2335,
+      "end": 2354,
+      "text": "Rajesh Kushal Hegde",
+      "pii_type": "PERSON",
+      "region": "global"
+    },
+    {
+      "start": 30556,
+      "end": 30575,
+      "text": "Rajesh Kushal Hegde",
+      "pii_type": "PERSON",
+      "region": "global"
+    },
+    {
+      "start": 32104,
+      "end": 32123,
+      "text": "Rajesh Kushal Hegde",
+      "pii_type": "PERSON",
+      "region": "global"
+    },
+    {
+      "start": 2396,
+      "end": 2414,
+      "text": "Rohit Kushal Hegde",
+      "pii_type": "PERSON",
+      "region": "global"
+    },
+    {
+      "start": 30137,
+      "end": 30155,
+      "text": "Rohit Kushal Hegde",
+      "pii_type": "PERSON",
+      "region": "global"
+    },
+    {
+      "start": 32125,
+      "end": 32143,
+      "text": "Rohit Kushal Hegde",
+      "pii_type": "PERSON",
+      "region": "global"
+    },
+    {
+      "start": 32148,
+      "end": 32167,
+      "text": "Rakhi Girija Shetty",
+      "pii_type": "PERSON",
+      "region": "global"
+    },
+    {
+      "start": 32748,
+      "end": 32767,
+      "text": "Rakhi Girija Shetty",
+      "pii_type": "PERSON",
+      "region": "global"
+    },
+    {
+      "start": 36111,
+      "end": 36130,
+      "text": "Rakhi Girija Shetty",
+      "pii_type": "PERSON",
+      "region": "global"
+    },
+    {
+      "start": 258679,
+      "end": 258701,
+      "text": "Dinesh Hirachand Munot",
+      "pii_type": "PERSON",
+      "region": "global"
+    },
+    {
+      "start": 296634,
+      "end": 296656,
+      "text": "Dinesh Hirachand Munot",
+      "pii_type": "PERSON",
+      "region": "global"
+    },
+    {
+      "start": 258706,
+      "end": 258724,
+      "text": "Ajay Shriram Patil",
+      "pii_type": "PERSON",
+      "region": "global"
+    },
+    {
+      "start": 296808,
+      "end": 296826,
+      "text": "Ajay Shriram Patil",
+      "pii_type": "PERSON",
+      "region": "global"
+    },
+    {
+      "start": 296960,
+      "end": 296976,
+      "text": "Ram Kumar Tiwari",
+      "pii_type": "PERSON",
+      "region": "global"
+    },
+    {
+      "start": 297099,
+      "end": 297109,
+      "text": "Indu Jacob",
+      "pii_type": "PERSON",
+      "region": "global"
+    },
+    {
+      "start": 8947,
+      "end": 8972,
+      "text": "KSH International Limited",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 23550,
+      "end": 23575,
+      "text": "KSH International Limited",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 24786,
+      "end": 24811,
+      "text": "KSH International Limited",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 20609,
+      "end": 20641,
+      "text": "Nuvama Wealth Management Limited",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 45470,
+      "end": 45502,
+      "text": "Nuvama Wealth Management Limited",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 55327,
+      "end": 55359,
+      "text": "Nuvama Wealth Management Limited",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 20978,
+      "end": 21002,
+      "text": "ICICI Securities Limited",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 45507,
+      "end": 45531,
+      "text": "ICICI Securities Limited",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 53075,
+      "end": 53099,
+      "text": "ICICI Securities Limited",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 235,
+      "end": 256,
+      "text": "U28129PN1979PLC141032",
+      "pii_type": "CIN",
+      "region": "global"
+    },
+    {
+      "start": 9293,
+      "end": 9314,
+      "text": "U28129PN1979PLC141032",
+      "pii_type": "CIN",
+      "region": "global"
+    },
+    {
+      "start": 295333,
+      "end": 295354,
+      "text": "U28129PN1979PLC141032",
+      "pii_type": "CIN",
+      "region": "global"
+    },
+    {
+      "start": 295843,
+      "end": 295864,
+      "text": "Kushal Subbayya Hegde",
+      "pii_type": "PERSON",
+      "region": "board_table"
+    },
+    {
+      "start": 296066,
+      "end": 296085,
+      "text": "Rajesh Kushal Hegde",
+      "pii_type": "PERSON",
+      "region": "board_table"
+    },
+    {
+      "start": 296217,
+      "end": 296235,
+      "text": "Rohit Kushal Hegde",
+      "pii_type": "PERSON",
+      "region": "board_table"
+    },
+    {
+      "start": 296411,
+      "end": 296430,
+      "text": "Rakhi Girija Shetty",
+      "pii_type": "PERSON",
+      "region": "board_table"
+    },
+    {
+      "start": 295904,
+      "end": 296065,
+      "text": "S. no. 245/ 104, Pushpakamal, Deccan Gymkhana Society, lane no. 3 Prabhat Road, opposite PYC basketball court, Deccan Gymkhana, Pune – 411 004 Maharashtra, India",
+      "pii_type": "ADDRESS",
+      "region": "board_table"
+    },
+    {
+      "start": 296113,
+      "end": 296216,
+      "text": "12 Buena Monte, NCL co-operative housing society, Panchvati, Pashan, Pune – 411 008, Maharashtra, India",
+      "pii_type": "ADDRESS",
+      "region": "board_table"
+    },
+    {
+      "start": 296269,
+      "end": 296410,
+      "text": "Pushpakamal Apartment, Flat – 1, S. no. 245/ 104, Prabhat Road Lane no. 3, Shivaji Nagar, Deccan Gymkhana, Pune – 411 004, Maharashtra, India",
+      "pii_type": "ADDRESS",
+      "region": "board_table"
+    },
+    {
+      "start": 296687,
+      "end": 296807,
+      "text": "Pratik Bunglow, Senapati Bapat Road, behind Sahara Hotel, Shivajinagar, Model Colony, Pune – 411 016, Maharashtra, India",
+      "pii_type": "ADDRESS",
+      "region": "board_table"
+    },
+    {
+      "start": 296857,
+      "end": 296959,
+      "text": "602, Gopalkrupa Apartment, Bhonde colony, Prabhat Road, Erandawane, Pune – 411 004, Maharashtra, India",
+      "pii_type": "ADDRESS",
+      "region": "board_table"
+    },
+    {
+      "start": 297007,
+      "end": 297098,
+      "text": "A-259, JK Road, Minal Residency, Huzur, Govindpura, Bhopal – 462 023, Madhya Pradesh, India",
+      "pii_type": "ADDRESS",
+      "region": "board_table"
+    },
+    {
+      "start": 297140,
+      "end": 297214,
+      "text": "A29, Abhimanshree Society, Pashan Road, Pune – 411 008, Maharashtra, India",
+      "pii_type": "ADDRESS",
+      "region": "board_table"
+    },
+    {
+      "start": 295895,
+      "end": 295903,
+      "text": "00135070",
+      "pii_type": "DIN",
+      "region": "board_table"
+    },
+    {
+      "start": 296104,
+      "end": 296112,
+      "text": "00114193",
+      "pii_type": "DIN",
+      "region": "board_table"
+    },
+    {
+      "start": 296260,
+      "end": 296268,
+      "text": "00134926",
+      "pii_type": "DIN",
+      "region": "board_table"
+    },
+    {
+      "start": 296451,
+      "end": 296459,
+      "text": "03124510",
+      "pii_type": "DIN",
+      "region": "board_table"
+    },
+    {
+      "start": 296678,
+      "end": 296686,
+      "text": "00049801",
+      "pii_type": "DIN",
+      "region": "board_table"
+    },
+    {
+      "start": 296848,
+      "end": 296856,
+      "text": "01217000",
+      "pii_type": "DIN",
+      "region": "board_table"
+    },
+    {
+      "start": 296998,
+      "end": 297006,
+      "text": "10938958",
+      "pii_type": "DIN",
+      "region": "board_table"
+    },
+    {
+      "start": 297131,
+      "end": 297139,
+      "text": "05293084",
+      "pii_type": "DIN",
+      "region": "board_table"
+    },
+    {
+      "start": 336,
+      "end": 409,
+      "text": "11/3, 11/4 and 11/5 Village Birdewadi Chakan Taluka - Khed Pune – 410 501",
+      "pii_type": "ADDRESS",
+      "region": "front"
+    },
+    {
+      "start": 429,
+      "end": 507,
+      "text": "201, Tower 2, Montreal Business Centre, Off Pallod Farms, Baner Pune – 411 045",
+      "pii_type": "ADDRESS",
+      "region": "front"
+    },
+    {
+      "start": 6678,
+      "end": 6711,
+      "text": "MUFG Intime India Private Limited",
+      "pii_type": "ORG",
+      "region": "front"
+    },
+    {
+      "start": 21324,
+      "end": 21357,
+      "text": "MUFG Intime India Private Limited",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 305435,
+      "end": 305468,
+      "text": "MUFG Intime India Private Limited",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 6722,
+      "end": 6755,
+      "text": "Link Intime India Private Limited",
+      "pii_type": "ORG",
+      "region": "front"
+    },
+    {
+      "start": 21368,
+      "end": 21401,
+      "text": "Link Intime India Private Limited",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 305479,
+      "end": 305512,
+      "text": "Link Intime India Private Limited",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 299904,
+      "end": 299936,
+      "text": "Nuvama Wealth Management Limited",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 304476,
+      "end": 304508,
+      "text": "Nuvama Wealth Management Limited",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 6371,
+      "end": 6402,
+      "text": "NuvamaWealth Management Limited",
+      "pii_type": "ORG",
+      "region": "front"
+    },
+    {
+      "start": 300274,
+      "end": 300298,
+      "text": "ICICI Securities Limited",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 304837,
+      "end": 304861,
+      "text": "ICICI Securities Limited",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 6485,
+      "end": 6508,
+      "text": "ICICISecurities Limited",
+      "pii_type": "ORG",
+      "region": "front"
+    },
+    {
+      "start": 182,
+      "end": 207,
+      "text": "KSH INTERNATIONAL LIMITED",
+      "pii_type": "ORG",
+      "region": "front"
+    },
+    {
+      "start": 7392,
+      "end": 7417,
+      "text": "KSH INTERNATIONAL LIMITED",
+      "pii_type": "ORG",
+      "region": "front"
+    },
+    {
+      "start": 10137,
+      "end": 10162,
+      "text": "KSH INTERNATIONAL LIMITED",
+      "pii_type": "ORG",
+      "region": "front"
+    },
+    {
+      "start": 2473,
+      "end": 2493,
+      "text": "Kirtane & Pandit LLP",
+      "pii_type": "ORG",
+      "region": "front"
+    },
+    {
+      "start": 25466,
+      "end": 25486,
+      "text": "Kirtane & Pandit LLP",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 27640,
+      "end": 27683,
+      "text": "Waterloo Industrial Park VI Private Limited",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 29261,
+      "end": 29304,
+      "text": "Waterloo Industrial Park VI Private Limited",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 32311,
+      "end": 32354,
+      "text": "Waterloo Industrial Park VI Private Limited",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 31793,
+      "end": 31816,
+      "text": "Dhaulagiri Family Trust",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 32169,
+      "end": 32192,
+      "text": "Dhaulagiri Family Trust",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 32488,
+      "end": 32511,
+      "text": "Dhaulagiri Family Trust",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 800,
+      "end": 823,
+      "text": "DHAULAGIRI FAMILY TRUST",
+      "pii_type": "ORG",
+      "region": "front"
+    },
+    {
+      "start": 9854,
+      "end": 9877,
+      "text": "DHAULAGIRI FAMILY TRUST",
+      "pii_type": "ORG",
+      "region": "front"
+    },
+    {
+      "start": 32194,
+      "end": 32214,
+      "text": "Everest Family Trust",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 32513,
+      "end": 32533,
+      "text": "Everest Family Trust",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 32714,
+      "end": 32734,
+      "text": "Everest Family Trust",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 825,
+      "end": 845,
+      "text": "EVEREST FAMILY TRUST",
+      "pii_type": "ORG",
+      "region": "front"
+    },
+    {
+      "start": 9879,
+      "end": 9899,
+      "text": "EVEREST\nFAMILY TRUST",
+      "pii_type": "ORG",
+      "region": "front"
+    },
+    {
+      "start": 32216,
+      "end": 32235,
+      "text": "Makalu Family Trust",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 32535,
+      "end": 32554,
+      "text": "Makalu Family Trust",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 34452,
+      "end": 34471,
+      "text": "Makalu Family Trust",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 847,
+      "end": 866,
+      "text": "MAKALU FAMILY TRUST",
+      "pii_type": "ORG",
+      "region": "front"
+    },
+    {
+      "start": 9901,
+      "end": 9920,
+      "text": "MAKALU FAMILY TRUST",
+      "pii_type": "ORG",
+      "region": "front"
+    },
+    {
+      "start": 31770,
+      "end": 31788,
+      "text": "Broad Family Trust",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 32556,
+      "end": 32574,
+      "text": "Broad Family Trust",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 868,
+      "end": 886,
+      "text": "BROAD FAMILY TRUST",
+      "pii_type": "ORG",
+      "region": "front"
+    },
+    {
+      "start": 9922,
+      "end": 9940,
+      "text": "BROAD FAMILY TRUST",
+      "pii_type": "ORG",
+      "region": "front"
+    },
+    {
+      "start": 32237,
+      "end": 32255,
+      "text": "Broad\nFamily Trust",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 32257,
+      "end": 32279,
+      "text": "Annapurna Family Trust",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 32576,
+      "end": 32598,
+      "text": "Annapurna Family Trust",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 32827,
+      "end": 32849,
+      "text": "Annapurna Family Trust",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 888,
+      "end": 910,
+      "text": "ANNAPURNA FAMILY TRUST",
+      "pii_type": "ORG",
+      "region": "front"
+    },
+    {
+      "start": 9942,
+      "end": 9964,
+      "text": "ANNAPURNA FAMILY TRUST",
+      "pii_type": "ORG",
+      "region": "front"
+    },
+    {
+      "start": 32281,
+      "end": 32306,
+      "text": "Kanchenjunga Family Trust",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 32604,
+      "end": 32629,
+      "text": "Kanchenjunga Family Trust",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 34561,
+      "end": 34586,
+      "text": "Kanchenjunga Family Trust",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 912,
+      "end": 937,
+      "text": "KANCHENJUNGA FAMILY TRUST",
+      "pii_type": "ORG",
+      "region": "front"
+    },
+    {
+      "start": 9966,
+      "end": 9991,
+      "text": "KANCHENJUNGA FAMILY TRUST",
+      "pii_type": "ORG",
+      "region": "front"
+    },
+    {
+      "start": 51638,
+      "end": 51655,
+      "text": "HDFC Bank Limited",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 7462,
+      "end": 7502,
+      "text": "Bhandary Metal Extrusion Private Limited",
+      "pii_type": "ORG",
+      "region": "front"
+    },
+    {
+      "start": 7734,
+      "end": 7774,
+      "text": "Bhandary Metal Extrusion Private Limited",
+      "pii_type": "ORG",
+      "region": "front"
+    },
+    {
+      "start": 29081,
+      "end": 29124,
+      "text": "Waterloo Industrial Park II Private Limited",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 29126,
+      "end": 29170,
+      "text": "Waterloo Industrial Park III Private Limited",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 29172,
+      "end": 29215,
+      "text": "Waterloo Industrial Park IV Private Limited",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 29306,
+      "end": 29351,
+      "text": "Waterloo Industrial Park VIII Private Limited",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 29353,
+      "end": 29396,
+      "text": "Waterloo Industrial Park IX Private Limited",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 29496,
+      "end": 29529,
+      "text": "KSH Infra Park IV Private Limited",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 32060,
+      "end": 32081,
+      "text": "Kushal Subbayya Hegde",
+      "pii_type": "PERSON",
+      "region": "global"
+    },
+    {
+      "start": 32385,
+      "end": 32406,
+      "text": "Kushal Subbayya Hegde",
+      "pii_type": "PERSON",
+      "region": "global"
+    },
+    {
+      "start": 694,
+      "end": 715,
+      "text": "KUSHAL SUBBAYYA HEGDE",
+      "pii_type": "PERSON",
+      "region": "front"
+    },
+    {
+      "start": 9748,
+      "end": 9769,
+      "text": "KUSHAL SUBBAYYA HEGDE",
+      "pii_type": "PERSON",
+      "region": "front"
+    },
+    {
+      "start": 32408,
+      "end": 32427,
+      "text": "Pushpa Kushal Hegde",
+      "pii_type": "PERSON",
+      "region": "global"
+    },
+    {
+      "start": 717,
+      "end": 736,
+      "text": "PUSHPA KUSHAL HEGDE",
+      "pii_type": "PERSON",
+      "region": "front"
+    },
+    {
+      "start": 9771,
+      "end": 9790,
+      "text": "PUSHPA KUSHAL HEGDE",
+      "pii_type": "PERSON",
+      "region": "front"
+    },
+    {
+      "start": 32429,
+      "end": 32448,
+      "text": "Rajesh Kushal Hegde",
+      "pii_type": "PERSON",
+      "region": "global"
+    },
+    {
+      "start": 32644,
+      "end": 32663,
+      "text": "Rajesh Kushal Hegde",
+      "pii_type": "PERSON",
+      "region": "global"
+    },
+    {
+      "start": 738,
+      "end": 757,
+      "text": "RAJESH KUSHAL HEGDE",
+      "pii_type": "PERSON",
+      "region": "front"
+    },
+    {
+      "start": 9792,
+      "end": 9811,
+      "text": "RAJESH KUSHAL HEGDE",
+      "pii_type": "PERSON",
+      "region": "front"
+    },
+    {
+      "start": 10893,
+      "end": 10912,
+      "text": "RAJESH KUSHAL HEGDE",
+      "pii_type": "PERSON",
+      "region": "front"
+    },
+    {
+      "start": 32453,
+      "end": 32471,
+      "text": "Rohit Kushal Hegde",
+      "pii_type": "PERSON",
+      "region": "global"
+    },
+    {
+      "start": 34383,
+      "end": 34401,
+      "text": "Rohit Kushal Hegde",
+      "pii_type": "PERSON",
+      "region": "global"
+    },
+    {
+      "start": 759,
+      "end": 777,
+      "text": "ROHIT KUSHAL HEGDE",
+      "pii_type": "PERSON",
+      "region": "front"
+    },
+    {
+      "start": 9813,
+      "end": 9831,
+      "text": "ROHIT KUSHAL HEGDE",
+      "pii_type": "PERSON",
+      "region": "front"
+    },
+    {
+      "start": 11003,
+      "end": 11021,
+      "text": "ROHIT KUSHAL HEGDE",
+      "pii_type": "PERSON",
+      "region": "front"
+    },
+    {
+      "start": 297377,
+      "end": 297394,
+      "text": "Sarthak Malvadkar",
+      "pii_type": "PERSON",
+      "region": "global"
+    },
+    {
+      "start": 6757,
+      "end": 6777,
+      "text": "Shanti Gopalkrishnan",
+      "pii_type": "PERSON",
+      "region": "front"
+    },
+    {
+      "start": 21677,
+      "end": 21697,
+      "text": "Shanti Gopalkrishnan",
+      "pii_type": "PERSON",
+      "region": "global"
+    },
+    {
+      "start": 305792,
+      "end": 305812,
+      "text": "Shanti Gopalkrishnan",
+      "pii_type": "PERSON",
+      "region": "global"
+    },
+    {
+      "start": 26846,
+      "end": 26861,
+      "text": "Sandesh Bhagwat",
+      "pii_type": "PERSON",
+      "region": "global"
+    },
+    {
+      "start": 34488,
+      "end": 34510,
+      "text": "Sangeeta Ramprasad Rai",
+      "pii_type": "PERSON",
+      "region": "global"
+    },
+    {
+      "start": 27045,
+      "end": 27055,
+      "text": "Amod Joshi",
+      "pii_type": "PERSON",
+      "region": "global"
+    },
+    {
+      "start": 6813,
+      "end": 6850,
+      "text": "kshinternational.ipo@in.mpms.mufg.com",
+      "pii_type": "EMAIL",
+      "region": "front"
+    },
+    {
+      "start": 20865,
+      "end": 20894,
+      "text": "customerservice.mb@nuvama.com",
+      "pii_type": "EMAIL",
+      "region": "global"
+    },
+    {
+      "start": 21207,
+      "end": 21239,
+      "text": "customercare@icicisecurities.com",
+      "pii_type": "EMAIL",
+      "region": "global"
+    },
+    {
+      "start": 21528,
+      "end": 21565,
+      "text": "kshinternational.ipo@in.mpms.mufg.com",
+      "pii_type": "EMAIL",
+      "region": "global"
+    },
+    {
+      "start": 21623,
+      "end": 21660,
+      "text": "kshinternational.ipo@in.mpms.mufg.com",
+      "pii_type": "EMAIL",
+      "region": "global"
+    },
+    {
+      "start": 300164,
+      "end": 300193,
+      "text": "customerservice.mb@nuvama.com",
+      "pii_type": "EMAIL",
+      "region": "global"
+    },
+    {
+      "start": 300509,
+      "end": 300541,
+      "text": "customercare@icicisecurities.com",
+      "pii_type": "EMAIL",
+      "region": "global"
+    },
+    {
+      "start": 304665,
+      "end": 304683,
+      "text": "ksh.ipo@nuvama.com",
+      "pii_type": "EMAIL",
+      "region": "global"
+    },
+    {
+      "start": 304685,
+      "end": 304711,
+      "text": "prakash.boricha@nuvama.com",
+      "pii_type": "EMAIL",
+      "region": "global"
+    },
+    {
+      "start": 304717,
+      "end": 304741,
+      "text": "sheetal.parab@nuvama.com",
+      "pii_type": "EMAIL",
+      "region": "global"
+    },
+    {
+      "start": 304988,
+      "end": 305011,
+      "text": "ksh@icicisecurities.com",
+      "pii_type": "EMAIL",
+      "region": "global"
+    },
+    {
+      "start": 305072,
+      "end": 305104,
+      "text": "customercare@icicisecurities.com",
+      "pii_type": "EMAIL",
+      "region": "global"
+    },
+    {
+      "start": 305367,
+      "end": 305383,
+      "text": "ipo@trilegal.com",
+      "pii_type": "EMAIL",
+      "region": "global"
+    },
+    {
+      "start": 305643,
+      "end": 305680,
+      "text": "kshinternational.ipo@in.mpms.mufg.com",
+      "pii_type": "EMAIL",
+      "region": "global"
+    },
+    {
+      "start": 305708,
+      "end": 305745,
+      "text": "kshinternational.ipo@in.mpms.mufg.com",
+      "pii_type": "EMAIL",
+      "region": "global"
+    },
+    {
+      "start": 9334,
+      "end": 9410,
+      "text": "11/3, 11/4 and 11/5, Village Birdewadi, Chakan Taluka - Khed, Pune – 410 501",
+      "pii_type": "ADDRESS",
+      "region": "front"
+    },
+    {
+      "start": 9450,
+      "end": 9529,
+      "text": "201, Tower 2, Montreal Business Centre, Off Pallod Farms, Baner, Pune – 411 045",
+      "pii_type": "ADDRESS",
+      "region": "front"
+    },
+    {
+      "start": 20642,
+      "end": 20746,
+      "text": "801 - 804, Wing A, Building No 3, Inspire BKC, G Block, Bandra Kurla Complex, Bandra East, Mumbai 400051",
+      "pii_type": "ADDRESS",
+      "region": "global"
+    },
+    {
+      "start": 21403,
+      "end": 21476,
+      "text": "C-101, Embassy 247, 1st Floor, L B S Marg, Vikhroli (West), Mumbai 400083",
+      "pii_type": "ADDRESS",
+      "region": "global"
+    },
+    {
+      "start": 23808,
+      "end": 23887,
+      "text": "201, Tower 2, Montreal Business Centre, Off Pallod Farms, Baner, Pune – 411 045",
+      "pii_type": "ADDRESS",
+      "region": "global"
+    },
+    {
+      "start": 27521,
+      "end": 27600,
+      "text": "201, Tower 2, Montreal Business Centre, Off Pallod Farms, Baner, Pune – 411 045",
+      "pii_type": "ADDRESS",
+      "region": "global"
+    },
+    {
+      "start": 32916,
+      "end": 32990,
+      "text": "11/3, 11/4 and 11/5, Village Birdewadi, Chakan Taluka-Khed, Pune – 410 501",
+      "pii_type": "ADDRESS",
+      "region": "global"
+    },
+    {
+      "start": 295555,
+      "end": 295640,
+      "text": "Building Block A 1st and 2nd floor Near Akurdi Railway Station Akurdi, Pune – 411 044",
+      "pii_type": "ADDRESS",
+      "region": "global"
+    },
+    {
+      "start": 296524,
+      "end": 296614,
+      "text": "3 Prabhat Road, opposite PYC basketball court, Erandawane, Deccan Gymkhana, Pune – 411 004",
+      "pii_type": "ADDRESS",
+      "region": "board_table"
+    },
+    {
+      "start": 300313,
+      "end": 300370,
+      "text": "House Appasaheb Marathe Marg Prabhadevi, Mumbai – 400 025",
+      "pii_type": "ADDRESS",
+      "region": "global"
+    },
+    {
+      "start": 304876,
+      "end": 304933,
+      "text": "House Appasaheb Marathe Marg Prabhadevi, Mumbai – 400 025",
+      "pii_type": "ADDRESS",
+      "region": "global"
+    },
+    {
+      "start": 21003,
+      "end": 21073,
+      "text": "ICICI Venture House, Appasaheb Marathe Marg, Prabhadevi, Mumbai 400025",
+      "pii_type": "ADDRESS",
+      "region": "global"
+    },
+    {
+      "start": 6403,
+      "end": 6430,
+      "text": "Lokesh Shah/ Soumavo Sarkar",
+      "pii_type": "PERSON",
+      "region": "global"
+    },
+    {
+      "start": 6509,
+      "end": 6538,
+      "text": "Kishan Rastogi/ Abhijit Diwan",
+      "pii_type": "PERSON",
+      "region": "global"
+    },
+    {
+      "start": 20911,
+      "end": 20938,
+      "text": "Lokesh Shah/ Soumavo Sarkar",
+      "pii_type": "PERSON",
+      "region": "global"
+    },
+    {
+      "start": 21256,
+      "end": 21284,
+      "text": "Kishan Rastogi/Abhijit Diwan",
+      "pii_type": "PERSON",
+      "region": "global"
+    },
+    {
+      "start": 300210,
+      "end": 300237,
+      "text": "Lokesh Shah/ Soumavo Sarkar",
+      "pii_type": "PERSON",
+      "region": "global"
+    },
+    {
+      "start": 300558,
+      "end": 300586,
+      "text": "Kishan Rastogi/Abhijit Diwan",
+      "pii_type": "PERSON",
+      "region": "global"
+    },
+    {
+      "start": 305121,
+      "end": 305149,
+      "text": "Kishan Rastogi/Abhijit Diwan",
+      "pii_type": "PERSON",
+      "region": "global"
+    },
+    {
+      "start": 9639,
+      "end": 9656,
+      "text": "+ 91 20 4505 3237",
+      "pii_type": "PHONE",
+      "region": "global"
+    },
+    {
+      "start": 20772,
+      "end": 20787,
+      "text": "+91 22 40094400",
+      "pii_type": "PHONE",
+      "region": "global"
+    },
+    {
+      "start": 300071,
+      "end": 300086,
+      "text": "+91 22 40094400",
+      "pii_type": "PHONE",
+      "region": "global"
+    },
+    {
+      "start": 304640,
+      "end": 304657,
+      "text": "+ 91 22 4009 4400",
+      "pii_type": "PHONE",
+      "region": "global"
+    },
+    {
+      "start": 304964,
+      "end": 304980,
+      "text": "+91 22 6807 7100",
+      "pii_type": "PHONE",
+      "region": "global"
+    },
+    {
+      "start": 305395,
+      "end": 305411,
+      "text": "+91 22 4079 1000",
+      "pii_type": "PHONE",
+      "region": "global"
+    },
+    {
+      "start": 7780,
+      "end": 7813,
+      "text": "KSH International Private Limited",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 28880,
+      "end": 28913,
+      "text": "KSH Infra Park VI Private Limited",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 28915,
+      "end": 28946,
+      "text": "KSH Distriparks Private Limited",
+      "pii_type": "ORG",
+      "region": "global"
+    },
+    {
+      "start": 28948,
+      "end": 28988,
+      "text": "KSH Integrated Logistics Private Limited",
+      "pii_type": "ORG",
+      "region": "global"
+    }
+  ]
+}
