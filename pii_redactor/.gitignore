@@ -1,0 +1,33 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+*.egg-info/
+dist/
+build/
+.DS_Store
+.idea/
+.vscode/
+
+# Personal reference docs (kept local only)
+docs/
+
+# One-shot gold maintenance scripts
+eval/expand_gold_contacts.py
+eval/clean_gold_contacts.py
+eval/dedupe_gold.py
+eval/prune_undetectable_gold.py
+
+# Scratch samples / smoke runs
+data/_smoke_sample.txt
+
+# outputs: ignore by default, keep submission artifacts
+outputs/*
+!outputs/.gitkeep
+!outputs/redacted_prospectus.docx
+!outputs/audit.jsonl
+!outputs/eval_report.md
+!outputs/eval_metrics.json
+!outputs/eval_metrics_regex_only.json

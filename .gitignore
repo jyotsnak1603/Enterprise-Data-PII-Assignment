@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.venv/
+venv/
+.env
+
+# Local / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Personal reference (not for invigilators)
+pii_redactor/docs/
+
+# One-shot gold maintenance scripts (not needed to run the tool)
+pii_redactor/eval/expand_gold_contacts.py
+pii_redactor/eval/clean_gold_contacts.py
+pii_redactor/eval/dedupe_gold.py
+pii_redactor/eval/prune_undetectable_gold.py
+
+# Smoke / scratch samples
+pii_redactor/data/_smoke_sample.txt
+pii_redactor/outputs/smoke_*
+
+# Keep submission artifacts under outputs/
+pii_redactor/outputs/*
+!pii_redactor/outputs/.gitkeep
+!pii_redactor/outputs/redacted_prospectus.docx
+!pii_redactor/outputs/audit.jsonl
+!pii_redactor/outputs/eval_report.md
+!pii_redactor/outputs/eval_metrics.json
+!pii_redactor/outputs/eval_metrics_regex_only.json

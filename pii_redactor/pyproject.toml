@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pii-redactor"
+version = "0.1.0"
+description = "Hybrid cascade PII redaction for enterprise prospectus documents"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "spacy>=3.7.0",
+  "python-docx>=1.1.0",
+  "Faker>=24.0.0",
+  "PyYAML>=6.0",
+  "pypdf>=4.0.0",
+]
+
+[project.scripts]
+pii-redact = "pii_redactor.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
