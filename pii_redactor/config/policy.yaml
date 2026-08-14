@@ -1,0 +1,135 @@
+seed: 42
+
+pii_types:
+  PERSON: true
+  EMAIL: true
+  PHONE: true
+  ORG: true
+  ADDRESS: true
+  SSN: true
+  CREDIT_CARD: true
+  DOB: true
+  IP_ADDRESS: true
+  # India-enterprise extras (config-flagged)
+  PAN: true
+  DIN: true
+  CIN: true
+
+# Age is demographic adjacency, NOT a date of birth. Never treat as DOB.
+age_is_not_dob: true
+
+company_policy:
+  redact_orgs: true
+  redact_issuer: true
+  issuer_names:
+    - "KSH International Limited"
+    - "KSH International"
+  # Exchange / statute / prospectus jargon — do not redact as ORG
+  allowlist:
+    - "BSE"
+    - "NSE"
+    - "BSE Limited"
+    - "National Stock Exchange of India Limited"
+    - "SEBI"
+    - "Companies Act"
+    - "Equity Shares"
+    - "Equity Share"
+    - "Book Building Process"
+    - "Red Herring Prospectus"
+    - "ASBA"
+    - "UPI"
+    - "QIB"
+    - "NII"
+    - "RII"
+    - "Bids"
+    - "Bidders"
+    - "Board"
+    - "Company"
+    - "Prospectus"
+    - "Registrar"
+    - "Syndicate"
+    - "EQUITY"
+    - "Anchor Investors"
+    - "Non-Institutional Investors"
+    - "Promoter Group"
+    - "Promoter Selling Shareholders"
+    - "the Promoter Selling Shareholders"
+    - "the Net Proceeds"
+    - "the Offer Price"
+    - "the Equity Shares"
+    - "the Offer for Sale"
+    - "the Restated Financial Statements"
+    - "the Net QIB Portion"
+    - "the Non-Institutional Portion"
+    - "the CARE Report"
+    - "Maharashtra"
+    - "Offer"
+    - "Bid"
+    - "Directors"
+    - "Promoters"
+    - "Statutory Auditors"
+    - "Designated Intermediaries"
+    - "Registered Office"
+    - "Mutual Funds"
+    - "ASBA Forms"
+    - "Ind AS"
+    - "inter alia"
+    - "ICDR Master Circular"
+    - "Exchange Board of India"
+    - "Proposed Capital Expenditure"
+    - "IPO Committee"
+    - "Financial Express"
+
+# Never use role titles as PERSON identity keys / synthetic merges
+role_title_blocklist:
+  - "Managing Director"
+  - "Whole-time Director"
+  - "Independent Director"
+  - "Non-Executive Director"
+  - "Company Secretary"
+  - "Compliance Officer"
+  - "Chief Financial Officer"
+  - "Promoter"
+  - "Promoter Selling Shareholder"
+  - "the Managing Director"
+  - "Contact Person"
+  - "ChairmanandExecutive Director"
+  - "Joint Managing Director"
+  - "Executive Director"
+  - "Chairman"
+
+# NER single/multi-token jargon often tagged PERSON
+person_noise_blocklist:
+  - "Offer"
+  - "Bid"
+  - "Email"
+  - "Directors"
+  - "Promoters"
+  - "Cap Price"
+  - "Mutual Funds"
+  - "UPI Bidders"
+  - "I-Sec"
+  - "Supa Facility"
+  - "Chakan Taluka - Khed"
+  - "Baner"
+
+phone_region: IN
+
+llm:
+  enabled: false
+  provider: openai
+  model: gpt-4o-mini
+  only_labels: [PERSON, ORG]
+  min_trigger: low_confidence_or_ambiguous
+  max_spans: 100
+  confidence_threshold: 0.75
+
+synthetic:
+  # PERSON keys: full-name string equality only after casefold + whitespace squeeze.
+  # Never merge on surname alone or role-title alone.
+  person_key_mode: full_name_equality
+  email_domain: example.com
+
+detectors:
+  ner_model: en_core_web_sm
+  use_presidio_fallback: false
